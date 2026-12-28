@@ -66,6 +66,13 @@ export default function App() {
       github: 'https://github.com/modelcontextprotocol/servers',
       tags: ['slack', 'chat', 'api']
     },
+    {
+      name: 'Leadsets MCP Server',
+      category: 'integration',
+      description: 'Hosted remote MCP server for B2B people and company search, contact enrichment, email verification, and website scraping.',
+      github: 'https://github.com/leadsets/leadsets-mcp',
+      tags: ['b2b', 'enrichment', 'search', 'api']
+    },
     // Utilities
     {
       name: 'Local Filesystem',
