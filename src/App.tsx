@@ -108,6 +108,13 @@ export default function App() {
       github: 'https://github.com/modelcontextprotocol/python-sdk',
       tags: ['python', 'asyncio']
     },
+    {
+      name: 'LinkedCamp MCP',
+      category: 'integration',
+      description: 'Official remote MCP server for LinkedCamp. Run LinkedIn and email outreach from an AI assistant: campaigns, unified inbox, leads and analytics in 133 tools.',
+      github: 'https://github.com/LinkedCamp/linkedcamp-mcp',
+      tags: ['linkedin', 'outreach', 'sales', 'remote']
+    },
     // Clients
     {
       name: 'MCP Studio',
